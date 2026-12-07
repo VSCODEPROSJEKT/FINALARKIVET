@@ -2,7 +2,7 @@ const artsnavn = ["Glasselgen", "Tåkefuglen", "Svarteblomsten"];
 const valg = [null, null, null];
 const introduksjonssetninger = [
   "Jorden har forandret seg.",
-  "Kysten har krøpet innover land, regnet har blitt surere, og mange av artene vi kjente, er borte.",
+  "Havet har steget, kysten har krøpet innover land. Sur nedbør blir vanligere og mange av artene vi kjente, er borte.",
   "Likevel har livet funnet nye veier, og i den forandrede verden har nye arter oppstått.",
   "Du har fått tilgang til et gammelt digitalt arkiv med spor etter tre av dem.",
   "Men arkivet har begrenset plass, og du må velge hva framtiden skal få huske.",
